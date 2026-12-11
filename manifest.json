@@ -1,6 +1,6 @@
 {
     "version": "1.0.2",
-    "size": 383512,
+    "size": 383664,
     "md5": "0123456789abcdef0123456789abcdef",
-    "url": "https://your-server.com/ees/firmware.bin"
+    "url": "https://raw.githubusercontent.com/KrishnavamshiKKV/esp32-ota/main/EES_Scoreboard_S3_OTA.ino.bin"
 }
